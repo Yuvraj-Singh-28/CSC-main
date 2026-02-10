@@ -1,0 +1,177 @@
+/* Global Styles */
+body {
+    background: linear-gradient(to bottom right, #caf0f8, #ade8f4);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #023047;
+}
+
+/* Header Title */
+h1 {
+    text-align: center;
+    font-size: 60px;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    color: #023047;
+}
+
+/* Section Headings */
+h2 {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 100;
+    margin-top: 40px;
+    color: #023047;
+}
+
+/* Paragraph Styling */
+p {
+    text-align: center;
+    font-size: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Grid Container for Chess Topics */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px 80px;
+}
+
+/* Each Chess Piece Section */
+.piece {
+    background-color: white;
+    padding: 20px;
+    border-left: 6px solid #023047;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(2, 48, 71, 0.2);
+    transition: transform 0.3s;
+}
+
+.piece:hover {
+    transform: scale(1.03);
+}
+
+/* Video */
+iframe {
+    display: block;
+    margin: 40px auto;
+    max-width: 90%;
+    height: 400px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    border: 3px solid #023047;
+}
+
+/* HR with Shadow */
+hr {
+    color: #023047;
+    background-color: #023047;
+    width: 900px;
+    height: 3px;
+    border: #023047 solid 1px;
+    box-shadow: 0 4px 5px rgba(1, 26, 50, 0.8);
+    margin: 50px auto;
+}
+
+/* Useful Links List */
+ul {
+    list-style-type: square;
+    max-width: 900px;
+    margin: 20px auto;
+    font-size: 18px;
+    color: #023047;
+    padding-left: 40px;
+}
+
+/* Link Styling */
+a {
+    color: #023047;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #219ebc;
+    text-decoration: underline;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 45px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .grid-container {
+        padding: 20px;
+    }
+
+    iframe {
+        height: 250px;
+    }
+
+    hr {
+        width: 90%;
+    }
+}
+nav {
+    background-color: #023047;
+    border-bottom: 4px solid #8ecae6;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+nav img {
+    width: 240px;
+}
+
+/* Navigation Links */
+nav a {
+    text-decoration: none;
+    color: white;
+    
+    font-size: 25px;
+    margin-left: 25px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #8ecae6;
+    color: #023047;
+}
+footer {
+    background-color: #023047;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin-top: 50px;
+}
+.footerp{
+     color: white;
+}
+.divimg {
+  display: flex;
+  justify-content: center;
+}
+
+.img2 {
+  width: 50%;
+}
